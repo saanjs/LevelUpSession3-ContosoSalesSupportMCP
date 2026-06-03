@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11801.241 oobstable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContosoSalesSupportMCP", "ContosoSalesSupportMCP.csproj", "{305EB4BA-32D5-0967-6531-8B7DF1F04546}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{305EB4BA-32D5-0967-6531-8B7DF1F04546}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{305EB4BA-32D5-0967-6531-8B7DF1F04546}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{305EB4BA-32D5-0967-6531-8B7DF1F04546}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{305EB4BA-32D5-0967-6531-8B7DF1F04546}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {829B0FE5-171D-4120-88E0-69BBE2B259C8}
+	EndGlobalSection
+EndGlobal
